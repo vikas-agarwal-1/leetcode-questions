@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0217-contains-duplicate) |
 | [0260-single-number-iii](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0260-single-number-iii) |
+| [0283-move-zeroes](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0645-set-mismatch) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/vikas-agarwal-1/leetcode-questions/tree/master/0349-intersection-of-two-arrays) |
