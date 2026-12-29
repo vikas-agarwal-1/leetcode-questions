@@ -5,17 +5,13 @@ class Solution {
         int i = 0; 
         int j = 0;
         while(i < m && j < n) {
-            if(nums1[i] < nums2[j]) {
+            if(nums1[i] <= nums2[j]) {
                 arr[k++] = nums1[i];
                 i++;
-            }
-            else if (nums1[i] > nums2[j]) {
-                arr[k++] = nums2[j];
-                j++;
             }
             else {
-                arr[k++] = nums1[i];
-                i++;
+                arr[k++] = nums2[j];
+                j++;
             }
         }
         while(i < m) {
